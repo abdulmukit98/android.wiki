@@ -2,10 +2,10 @@ Welcome to the android wiki!
 
 # aksdjghknjg
 
-]eejntfk
-fg
+]eejntfk   <br>
+fg          <br>
  gfjnj
-f gnhkgh
+f gnhkgh    <br>
 ad;f gghjvkl
 
 ## sdjgljhkfkgn
