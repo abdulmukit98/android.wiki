@@ -6,6 +6,7 @@ The **emulator** application is located in the **SDK location/emulator/**
 
 ```
 cd C:\Users\ACER\AppData\Local\Android\Sdk\emulator\
+.\emulator.exe --list-avds
 .\emulator.exe -avd Pixel_2_API_30
 ```
 
