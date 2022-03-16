@@ -1,4 +1,4 @@
-When Android Emulator failed using OpenGL ES and suggest GPU rendering. Its needs to run for command-line initially. 
+When Android Emulator failed using OpenGL ES and suggest GPU rendering. Its needs to run from command-line initially. 
 
 The **emulator** application is located in the **SDK location/emulator/**
 
