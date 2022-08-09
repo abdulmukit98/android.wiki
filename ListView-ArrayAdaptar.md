@@ -1,0 +1,26 @@
+### Layout
+
+```
+Inside Linear Layout      
+
+    <ListView
+        android:id="@+id/listView"
+        android:divider="@color/black"
+        android:dividerHeight="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+
+```
+
+### Layout Resource File
+```
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textSize="25dp"
+    android:layout_margin="10dp"
+    />
+
+```
