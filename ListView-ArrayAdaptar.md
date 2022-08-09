@@ -24,3 +24,18 @@ Inside Linear Layout
         />
 
 ```
+
+### MainActivity
+```
+
+    String[] strArr = {"Bangladesh", "Canada", "Malaysia"};
+    
+
+        ArrayAdapter arrayAdapter =  new ArrayAdapter<String>(getApplicationContext(),
+                          R.layout.list_item, strArr);
+
+        ListView listView = findViewById(R.id.listView);
+        listView.setAdapter(arrayAdapter);
+
+
+```
