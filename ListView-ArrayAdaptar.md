@@ -39,3 +39,17 @@ Inside Linear Layout
 
 
 ```
+
+### OnItemClick
+
+```
+
+        listView.setOnItemClickListener(new AdapterView.OnItemClickListener() {
+            @Override
+            public void onItemClick(AdapterView<?> adapterView, View view, int i, long l) {
+                String country = arrayAdapter.getItem(i).toString();
+                Toast.makeText(MainActivity.this, ""+country, Toast.LENGTH_SHORT).show();
+            }
+        });    
+
+```
