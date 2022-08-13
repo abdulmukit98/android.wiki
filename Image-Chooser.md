@@ -1,13 +1,14 @@
 ```
 
-
-
     private void openFileChooser() {
         Intent intent = new Intent();
         intent.setType("image/*");
         intent.setAction(Intent.ACTION_GET_CONTENT);
         startActivityForResult(intent, Pick_Image_Request);
     }
+```
+
+```
 
     @Override
     protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
