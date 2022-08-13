@@ -33,7 +33,7 @@
     private String getFileExtension(Uri imageUri)
     {
         ContentResolver contentResolver = getContentResolver();
-        String ext = contentResolver.getType(imageUri);
+        String ext = contentResolver.getType(imageUri);            // image/jpeg
         return ext.substring(ext.indexOf('/') + 1);
     }
 
