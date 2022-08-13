@@ -25,3 +25,16 @@
 
 
 ```
+
+### Extension
+
+```
+
+    private String getFileExtension(Uri imageUri)
+    {
+        ContentResolver contentResolver = getContentResolver();
+        String ext = contentResolver.getType(imageUri);
+        return ext.substring(ext.indexOf('/') + 1);
+    }
+
+```
