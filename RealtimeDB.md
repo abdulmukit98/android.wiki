@@ -11,7 +11,8 @@ Data  entry
 
 .addOnSuccessListener
 .addOnFailureListener
-        
+
+Model variable must be public        
 ```
 
 ### Retrive Data
